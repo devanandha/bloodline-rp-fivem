@@ -329,7 +329,7 @@ Similarly, whitelist applications represent interest in joining the environment 
 
 For this reason, this repository reports the figures specifically as:
 
-- **150+ Discord community members**
+- **219 Discord community members (historical snapshot)**
 - **Approximately 200 whitelist applications**
 
 rather than converting them into unsupported player or usage statistics.
@@ -340,8 +340,13 @@ rather than converting them into unsupported player or usage statistics.
 
 Bloodline RP was developed within a real community-oriented context rather than solely as a local coding demonstration.
 
-The project combined approximately three months of development with a community that reached more than 150 Discord members and generated approximately 200 whitelist applications.
+The project combined approximately three months of development with a community that reached 219 Discord members at a documented historical snapshot and generated approximately 200 whitelist applications.
 
 This operational context helped turn technical requirements into practical engineering problems involving persistence, multiplayer state, permissions, administration, recovery and usability.
 
 Combined with the architecture, development, deployment and engineering evidence elsewhere in this repository, the community record provides another layer of evidence showing how Bloodline RP progressed from development into a functioning multiplayer project.
+
+
+## November 2026 follow-up
+
+See [Community Operations & November 2026 Update](community-operations-november-2026.md) for dated records, 109 Passport role assignments, 91 Visitor role assignments and historical txAdmin examples. These are not aggregate active-player counts. Gundu Gaming is an affiliated community, not independent recognition.
