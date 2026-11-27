@@ -58,4 +58,20 @@ Gundu Gaming is an affiliated community operated by a co-founder with a personal
 
 ## Evidence handling
 
-Original screenshots and supporting records are retained privately pending redaction and publication review. No production scripts, configuration files, credentials, invoices, personal identifiers or private communications are included in this update. Existing public visual evidence remains available in the [technical case study](https://github.com/devanandha/bloodline-rp-fivem-case-study). See also [community adoption](community-adoption.md), [engineering challenges](engineering-challenges.md) and [development timeline](development-timeline.md).
+Original screenshots and supporting records are retained privately. Eight selected cropped/redacted screenshots have been uploaded; original records are not included. No production scripts, configuration files, credentials, invoices, personal identifiers or private communications are included in this update. Existing public visual evidence remains available in the [technical case study](https://github.com/devanandha/bloodline-rp-fivem-case-study). See also [community adoption](community-adoption.md), [engineering challenges](engineering-challenges.md) and [development timeline](development-timeline.md).
+
+
+## Visual evidence
+
+The screenshots below are linked from the repository root. Redactions preserve relevant evidence while limiting personal information. The images supplement, rather than independently prove, the claims above.
+
+| Screenshot | Evidence |
+|---|---|
+| [Discord role assignment counts](../01-role-structure.png) | Discord role assignment counts |
+| [Passport and Visitor assignments](../02-passport-visitor-counts.png) | Passport and Visitor assignments |
+| [July txAdmin playtime examples](../03-historical-playtime.png) | July txAdmin playtime examples |
+| [November availability announcement](../04-server-online-announcement.png) | November availability announcement |
+| [July hotwire report](../05-hotwire-report.png) | July hotwire report |
+| [November jobs announcement](../06-november-jobs-announcement.png) | November jobs announcement |
+| [Vehicle showroom interface](../07-vehicle-showroom.png) | Vehicle showroom interface |
+| [Existing in-game banking account](../08-banking-dashboard.png) | Existing in-game banking account |
