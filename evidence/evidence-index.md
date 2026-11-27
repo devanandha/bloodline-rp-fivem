@@ -1,5 +1,9 @@
 # Bloodline RP — Engineering Evidence Index
 
+## November 2026 evidence update
+
+See [Community Operations & November 2026 Update](community-operations-november-2026.md) for dated role assignments, onboarding counts, historical playtime examples, promotional history and feature demonstrations, with attribution and evidence limitations.
+
 ## Purpose
 
 This index connects the main engineering claims documented in the Bloodline RP portfolio with the supporting technical case studies and evidence contained in this repository.
