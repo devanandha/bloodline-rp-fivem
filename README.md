@@ -18,6 +18,8 @@ The project grew from a server environment into an interconnected multiplayer pl
 
 Development involved much more than configuring individual resources. Systems had to operate together across vehicle ownership, inventory, characters, businesses, multiplayer sessions, persistence, permissions and failure recovery.
 
+The project is collaborative: the portfolio author holds founder and developer roles. Individual engineering responsibilities and third-party/AI-assisted contributions should be distinguished; see the [November evidence update](evidence/community-operations-november-2026.md).
+
 ### Project Context
 
 - **Development period:** approximately 3 months
@@ -59,6 +61,7 @@ For reviewers, the fastest route through the project is the **Engineering Eviden
 | Database design | [Database Architecture](evidence/database/database-architecture.md) |
 | Sanitised persistence evidence | [Schema Inventory](evidence/database/schema-inventory.md) |
 | Community/operational context | [Community Adoption](evidence/community-adoption.md) |
+| Dated community records and November update | [Community Operations & November 2026 Update](evidence/community-operations-november-2026.md) |
 | Visual evidence | [Demonstrations](demonstrations/) |
 
 ---
