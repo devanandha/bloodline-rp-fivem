@@ -18,7 +18,7 @@ The project grew from a server environment into an interconnected multiplayer pl
 
 Development involved much more than configuring individual resources. Systems had to operate together across vehicle ownership, inventory, characters, businesses, multiplayer sessions, persistence, permissions and failure recovery.
 
-The project is collaborative: the portfolio author holds founder and developer roles. Individual engineering responsibilities and third-party/AI-assisted contributions should be distinguished; see the [November evidence update](evidence/community-operations-november-2026.md).
+I was the sole developer of Bloodline RP, which I built for Noufal, a streamer. I handled server configuration, custom development, integration and testing. I used QBCore and other third-party resources alongside my own changes and AI-assisted work. The [November community record](evidence/community-operations-november-2026.md) explains how Discord roles relate to the work each of us did.
 
 ### Project Context
 
