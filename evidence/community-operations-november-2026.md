@@ -44,7 +44,9 @@ Individuals can hold multiple roles; counts must not be added to estimate unique
 
 ## Contribution and attribution
 
-The project has two founder-role accounts and two developer-role accounts. The portfolio author's account holds both roles. The other co-founder contributes to hosting/domain procurement and promotion. Allocation of individual engineering tasks between developers remains to be confirmed. The role records support participation but do not independently establish authorship of particular implementations. Custom development, AI-assisted work, modifications, integrations and third-party dependencies must be distinguished.
+I developed Bloodline RP for Noufal, a streamer. I was the sole developer responsible for the server build, customisation, integration and testing. Noufal supported the project through hosting, domain procurement and promotion.
+
+The two Discord Developer assignments shown above record account roles. They do not establish who wrote code. The earlier version of this note incorrectly implied that a second developer shared the engineering work. My role covers the Bloodline server build, including adaptations and AI-assisted work. Third-party frameworks, scripts and assets remain credited to their creators.
 
 ## November feature demonstrations
 
