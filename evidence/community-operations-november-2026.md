@@ -44,7 +44,7 @@ Individuals can hold multiple roles; counts must not be added to estimate unique
 
 ## Contribution and attribution
 
-I developed Bloodline RP for Noufal, a streamer. I was the sole developer responsible for the server build, customisation, integration and testing. Noufal supported the project through hosting, domain procurement and promotion.
+I developed Bloodline RP for Noufal, a streamer (Gundu Gaming). I was the sole developer responsible for the server build, customisation, integration and testing. Noufal supported the project through hosting, domain procurement and promotion.
 
 The two Discord Developer assignments shown above record account roles. They do not establish who wrote code. The earlier version of this note incorrectly implied that a second developer shared the engineering work. My role covers the Bloodline server build, including adaptations and AI-assisted work. Third-party frameworks, scripts and assets remain credited to their creators.
 
